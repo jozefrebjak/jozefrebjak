@@ -129,9 +129,9 @@ Also maintained: [codeigniter-freeradius](https://github.com/ict-solutions-dev/c
 
 ### ✨ Recent activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#40](https://github.com/ignitershop/ignitershop/issues/40) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-2. 🗣 Commented on [#40](https://github.com/ignitershop/ignitershop/issues/40#issuecomment-7581003741) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-3. ℹ️ Labeled issue [#39](https://github.com/ignitershop/ignitershop/issues/39) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-4. 🗣 Commented on [#39](https://github.com/ignitershop/ignitershop/issues/39#issuecomment-7581002233) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-5. ℹ️ Labeled issue [#38](https://github.com/ignitershop/ignitershop/issues/38) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+1. ❗ Opened issue [#51](https://github.com/ignitershop/ignitershop/issues/51) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+2. 💪 Opened PR [#52](https://github.com/ignitershop/ignitershop/pull/52) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+3. 🗣 Commented on [#40](https://github.com/ignitershop/ignitershop/issues/40#issuecomment-7588865139) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+4. ℹ️ Unlabeled issue [#40](https://github.com/ignitershop/ignitershop/issues/40) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+5. ❗ Opened issue [#50](https://github.com/ignitershop/ignitershop/issues/50) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
 <!--END_SECTION:activity-->
