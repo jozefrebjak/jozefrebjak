@@ -129,9 +129,9 @@ Also maintained: [codeigniter-freeradius](https://github.com/ict-solutions-dev/c
 
 ### ✨ Recent activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#87](https://github.com/ignitershop/ignitershop/issues/87) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-2. 🎉 Merged PR [#84](https://github.com/ignitershop/ignitershop/pull/84) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-3. 🎉 Merged PR [#82](https://github.com/ignitershop/ignitershop/pull/82) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-4. 🔒 Closed issue [#67](https://github.com/ignitershop/ignitershop/issues/67) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-5. 🎉 Merged PR [#80](https://github.com/ignitershop/ignitershop/pull/80) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+1. 💪 Opened PR [#123](https://github.com/ignitershop/ignitershop/pull/123) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+2. 🎉 Merged PR [#113](https://github.com/ignitershop/ignitershop/pull/113) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+3. 🔒 Closed issue [#104](https://github.com/ignitershop/ignitershop/issues/104) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+4. 💪 Opened PR [#122](https://github.com/ignitershop/ignitershop/pull/122) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+5. 🎉 Merged PR [#115](https://github.com/ignitershop/ignitershop/pull/115) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
 <!--END_SECTION:activity-->
