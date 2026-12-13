@@ -129,9 +129,9 @@ Also maintained: [codeigniter-freeradius](https://github.com/ict-solutions-dev/c
 
 ### ✨ Recent activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#123](https://github.com/ignitershop/ignitershop/pull/123) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-2. 🎉 Merged PR [#113](https://github.com/ignitershop/ignitershop/pull/113) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-3. 🔒 Closed issue [#104](https://github.com/ignitershop/ignitershop/issues/104) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-4. 💪 Opened PR [#122](https://github.com/ignitershop/ignitershop/pull/122) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-5. 🎉 Merged PR [#115](https://github.com/ignitershop/ignitershop/pull/115) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+1. 🚀 Published release [v0.2.0](https://github.com/ignitershop/skeleton/releases/tag/v0.2.0) in [ignitershop/skeleton](https://github.com/ignitershop/skeleton)
+2. 🚀 Published release [v0.2.0](https://github.com/ignitershop/ignitershop/releases/tag/v0.2.0) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+3. 🎉 Merged PR [#6](https://github.com/ignitershop/skeleton/pull/6) in [ignitershop/skeleton](https://github.com/ignitershop/skeleton)
+4. 💪 Opened PR [#6](https://github.com/ignitershop/skeleton/pull/6) in [ignitershop/skeleton](https://github.com/ignitershop/skeleton)
+5. 🎉 Merged PR [#164](https://github.com/ignitershop/ignitershop/pull/164) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
 <!--END_SECTION:activity-->
