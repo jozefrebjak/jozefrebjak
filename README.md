@@ -129,9 +129,9 @@ Also maintained: [codeigniter-freeradius](https://github.com/ict-solutions-dev/c
 
 ### ✨ Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#166](https://github.com/ignitershop/ignitershop/pull/166) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-2. 🔒 Closed issue [#165](https://github.com/ignitershop/ignitershop/issues/165) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-3. 💪 Opened PR [#166](https://github.com/ignitershop/ignitershop/pull/166) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-4. ❗ Opened issue [#165](https://github.com/ignitershop/ignitershop/issues/165) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-5. 🎉 Merged PR [#164](https://github.com/ignitershop/ignitershop/pull/164) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+1. 🎉 Merged PR [#1](https://github.com/jozefrebjak/swiftbar-vpn/pull/1) in [jozefrebjak/swiftbar-vpn](https://github.com/jozefrebjak/swiftbar-vpn)
+2. 💪 Opened PR [#1](https://github.com/jozefrebjak/swiftbar-vpn/pull/1) in [jozefrebjak/swiftbar-vpn](https://github.com/jozefrebjak/swiftbar-vpn)
+3. 🎉 Merged PR [#166](https://github.com/ignitershop/ignitershop/pull/166) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+4. 🔒 Closed issue [#165](https://github.com/ignitershop/ignitershop/issues/165) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+5. 💪 Opened PR [#166](https://github.com/ignitershop/ignitershop/pull/166) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
 <!--END_SECTION:activity-->
