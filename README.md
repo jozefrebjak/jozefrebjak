@@ -129,9 +129,9 @@ Also maintained: [codeigniter-freeradius](https://github.com/ict-solutions-dev/c
 
 ### ✨ Recent activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#68](https://github.com/Xyphen-IT/netbox-ddns/pull/68) in [Xyphen-IT/netbox-ddns](https://github.com/Xyphen-IT/netbox-ddns)
-2. 🎉 Merged PR [#1](https://github.com/jozefrebjak/swiftbar-vpn/pull/1) in [jozefrebjak/swiftbar-vpn](https://github.com/jozefrebjak/swiftbar-vpn)
-3. 💪 Opened PR [#1](https://github.com/jozefrebjak/swiftbar-vpn/pull/1) in [jozefrebjak/swiftbar-vpn](https://github.com/jozefrebjak/swiftbar-vpn)
-4. 🎉 Merged PR [#166](https://github.com/ignitershop/ignitershop/pull/166) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
-5. 🔒 Closed issue [#165](https://github.com/ignitershop/ignitershop/issues/165) in [ignitershop/ignitershop](https://github.com/ignitershop/ignitershop)
+1. 🎉 Merged PR [#2](https://github.com/jozefrebjak/netbox-eol/pull/2) in [jozefrebjak/netbox-eol](https://github.com/jozefrebjak/netbox-eol)
+2. 💪 Opened PR [#2](https://github.com/jozefrebjak/netbox-eol/pull/2) in [jozefrebjak/netbox-eol](https://github.com/jozefrebjak/netbox-eol)
+3. 🎉 Merged PR [#1](https://github.com/jozefrebjak/netbox-eol/pull/1) in [jozefrebjak/netbox-eol](https://github.com/jozefrebjak/netbox-eol)
+4. 💪 Opened PR [#1](https://github.com/jozefrebjak/netbox-eol/pull/1) in [jozefrebjak/netbox-eol](https://github.com/jozefrebjak/netbox-eol)
+5. 💪 Opened PR [#68](https://github.com/Xyphen-IT/netbox-ddns/pull/68) in [Xyphen-IT/netbox-ddns](https://github.com/Xyphen-IT/netbox-ddns)
 <!--END_SECTION:activity-->
