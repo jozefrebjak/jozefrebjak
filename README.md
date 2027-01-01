@@ -129,9 +129,9 @@ Also maintained: [codeigniter-freeradius](https://github.com/ict-solutions-dev/c
 
 ### ✨ Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/jozefrebjak/netbox-eol/pull/3) in [jozefrebjak/netbox-eol](https://github.com/jozefrebjak/netbox-eol)
-2. 💪 Opened PR [#3](https://github.com/jozefrebjak/netbox-eol/pull/3) in [jozefrebjak/netbox-eol](https://github.com/jozefrebjak/netbox-eol)
-3. 🎉 Merged PR [#2](https://github.com/jozefrebjak/netbox-eol/pull/2) in [jozefrebjak/netbox-eol](https://github.com/jozefrebjak/netbox-eol)
-4. 💪 Opened PR [#2](https://github.com/jozefrebjak/netbox-eol/pull/2) in [jozefrebjak/netbox-eol](https://github.com/jozefrebjak/netbox-eol)
-5. 🎉 Merged PR [#1](https://github.com/jozefrebjak/netbox-eol/pull/1) in [jozefrebjak/netbox-eol](https://github.com/jozefrebjak/netbox-eol)
+1. 🎉 Merged PR [#55](https://github.com/jozefrebjak/rebjak.com/pull/55) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
+2. 💪 Opened PR [#55](https://github.com/jozefrebjak/rebjak.com/pull/55) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
+3. 🎉 Merged PR [#54](https://github.com/jozefrebjak/rebjak.com/pull/54) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
+4. 💪 Opened PR [#54](https://github.com/jozefrebjak/rebjak.com/pull/54) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
+5. 💪 Opened PR [#41](https://github.com/INotSleep/Detour/pull/41) in [INotSleep/Detour](https://github.com/INotSleep/Detour)
 <!--END_SECTION:activity-->
