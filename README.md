@@ -129,9 +129,9 @@ Also maintained: [codeigniter-freeradius](https://github.com/ict-solutions-dev/c
 
 ### ✨ Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#55](https://github.com/jozefrebjak/rebjak.com/pull/55) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
-2. 💪 Opened PR [#55](https://github.com/jozefrebjak/rebjak.com/pull/55) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
-3. 🎉 Merged PR [#54](https://github.com/jozefrebjak/rebjak.com/pull/54) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
-4. 💪 Opened PR [#54](https://github.com/jozefrebjak/rebjak.com/pull/54) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
-5. 💪 Opened PR [#41](https://github.com/INotSleep/Detour/pull/41) in [INotSleep/Detour](https://github.com/INotSleep/Detour)
+1. 🎉 Merged PR [#41](https://github.com/INotSleep/Detour/pull/41) in [INotSleep/Detour](https://github.com/INotSleep/Detour)
+2. 🎉 Merged PR [#39](https://github.com/INotSleep/Detour/pull/39) in [INotSleep/Detour](https://github.com/INotSleep/Detour)
+3. 🎉 Merged PR [#55](https://github.com/jozefrebjak/rebjak.com/pull/55) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
+4. 💪 Opened PR [#55](https://github.com/jozefrebjak/rebjak.com/pull/55) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
+5. 🎉 Merged PR [#54](https://github.com/jozefrebjak/rebjak.com/pull/54) in [jozefrebjak/rebjak.com](https://github.com/jozefrebjak/rebjak.com)
 <!--END_SECTION:activity-->
